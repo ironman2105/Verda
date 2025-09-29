@@ -1,0 +1,490 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"> 
+  <title>
+   Verda
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-white text-gray-900">
+  <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+    <a class="flex items-center gap-2" href="#">
+         <div class="font-serif text-2xl font-semibold tracking-widest">
+     <img src="Verda_logo.png" alt="Optivue Logo" class="h-16 sm:h-12"/>
+    </div> 
+        <span class="font-semibold text-green-600 text-lg select-none">Verda</span>
+    </a>
+    <!-- Hamburger Icon -->
+    <div class="sm:hidden">
+        <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+            <i class="fas fa-bars text-xl"></i>
+        </button>
+    </div>
+    <nav class="hidden sm:flex space-x-8 text-sm text-gray-700 font-normal">
+        <a class="hover:text-gray-900" href="#">Home</a>
+        <a class="hover:text-gray-900" href="about.html">About</a>
+        <a class="hover:text-gray-900" href="service.html">Service</a>
+        <a class="hover:text-gray-900" href="blog.html">Blog</a>
+    </nav>
+    <a class="hidden sm:flex items-center gap-2 border border-green-400 rounded-full px-5 py-2 text-green-600 font-semibold text-sm hover:bg-green-50 transition" href="contact.html">
+        Contact
+        <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+    </a>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden sm:hidden bg-white absolute top-0 left-0 w-full h-full z-50">
+    <div class="flex justify-end p-6">
+        <button id="close-menu-button" class="text-gray-700 focus:outline-none">
+            <i class="fas fa-times text-xl"></i>
+        </button>
+    </div>
+    <nav class="flex flex-col items-center space-y-8 text-lg text-gray-700 font-normal mt-10">
+        <a class="hover:text-gray-900" href="#">Home</a>
+        <a class="hover:text-gray-900" href="about.html">About</a>
+        <a class="hover:text-gray-900" href="service.html">Service</a>
+        <a class="hover:text-gray-900" href="blog.html">Blog</a>
+        <a class="flex items-center gap-2 border border-green-400 rounded-full px-5 py-2 text-green-600 font-semibold text-sm hover:bg-green-50 transition" href="contact.html">
+            Contact
+            <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+        </a>
+    </nav>
+</div>
+  <main class="max-w-6xl mx-auto px-6 mt-6">
+    <section class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-6 sm:gap-0 mb-6">
+      <h1 class="text-2xl sm:text-3xl font-semibold max-w-[40ch] leading-snug">
+        Smarter Digital Solutions
+      </h1>
+      <div class="max-w-[480px] text-gray-600 text-sm leading-relaxed">
+        <p>
+          Discover powerful strategies, tools, and trends that help businesses grow online. From website design to digital marketing, we share insights to keep you ahead of the curve in a fast-changing digital world.
+        </p>
+        <a class="inline-flex items-center mt-2 text-green-600 font-semibold text-sm hover:underline" href="#">
+          Learn More
+          <i class="fas fa-arrow-right ml-1"></i>
+        </a>
+      </div>
+    </section>
+
+    <section class="mb-8">
+      <div class="relative w-full max-w-[900px] mx-auto overflow-hidden rounded-xl">
+        <div id="slider" class="flex transition-transform duration-500 ease-in-out">
+          <img
+            src="https://storage.googleapis.com/a1aa/image/5b30b1e3-174a-4393-dece-9b1b97f83587.jpg"
+            alt="Close-up of green seedlings growing in neat rows in a fertile field under natural daylight"
+            class="w-full flex-shrink-0 object-cover h-[180px] sm:h-[220px] rounded-xl"
+          />
+          <img
+            src="https://storage.googleapis.com/a1aa/image/54f0937b-8e6b-45a5-30e5-bbcd6686cd71.jpg"
+            alt="Tractor working in a golden wheat field under clear sky"
+            class="w-full flex-shrink-0 object-cover h-[180px] sm:h-[220px] rounded-xl mx-4"
+          />
+          <img
+            src="https://storage.googleapis.com/a1aa/image/2c24c1d1-2668-431d-6e9c-11f0cafd86d9.jpg"
+            alt="Close up of green wheat ears in a field with sunlight"
+            class="w-full flex-shrink-0 object-cover h-[180px] sm:h-[220px] rounded-xl"
+          />
+        </div>
+
+        <!-- Navigation buttons -->
+        <button
+          id="prevBtn"
+          aria-label="Previous image"
+          class="absolute top-1/2 left-2 -translate-y-1/2 bg-black bg-opacity-30 text-white rounded-full p-2 hover:bg-opacity-50 transition"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button
+          id="nextBtn"
+          aria-label="Next image"
+          class="absolute top-1/2 right-2 -translate-y-1/2 bg-black bg-opacity-30 text-white rounded-full p-2 hover:bg-opacity-50 transition"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <section class="flex justify-center space-x-3 mb-12">
+      <span class="w-3 h-3 rounded-full bg-gray-300"></span>
+      <span class="w-3 h-3 rounded-full bg-green-400"></span>
+      <span class="w-3 h-3 rounded-full bg-gray-300"></span>
+    </section>
+
+  </main>
+
+  <main class="max-w-7xl mx-auto px-6 py-10">
+   <h2 class="text-3xl font-semibold text-slate-900 mb-2">
+    Latest Insights & Resources
+   </h2>
+   <p class="text-sm text-gray-500 max-w-3xl mb-8">
+    Stay informed with expert tips, industry trends, and practical advice designed to help you grow, innovate, and stay ahead in a fast-changing digital world.
+   </p>
+   <section class="grid grid-cols-1 sm:grid-cols-3 gap-x-8 gap-y-10">
+    <article>
+     <img alt="Tractor working in a golden wheat field under clear sky" class="rounded-lg w-full object-cover" height="240" src="https://storage.googleapis.com/a1aa/image/54f0937b-8e6b-45a5-30e5-bbcd6686cd71.jpg" width="400"/>
+     <h3 class="mt-3 font-semibold text-gray-900 text-sm leading-tight">
+      5 Ways to Future-Proof Your Business in 2025
+     </h3>
+     <p class="text-xs text-gray-500 mt-1 leading-snug">
+      Learn practical strategies to adapt, scale, and thrive in a fast-evolving digital environment.
+     </p>
+     <a class="inline-flex items-center mt-2 text-xs font-semibold text-gray-900" href="#">
+      Learn more
+      <span class="ml-2 w-5 h-5 rounded-full bg-green-600 text-white flex items-center justify-center">
+       <i class="fas fa-arrow-up-right">
+       </i>
+      </span>
+     </a>
+    </article>
+    <article>
+     <img alt="Close up of green wheat ears in a field with sunlight" class="rounded-lg w-full object-cover" height="240" src="https://storage.googleapis.com/a1aa/image/2c24c1d1-2668-431d-6e9c-11f0cafd86d9.jpg" width="400"/>
+     <h3 class="mt-3 font-semibold text-gray-900 text-sm leading-tight">
+      The Power of Branding: What Most Businesses Miss
+     </h3>
+     <p class="text-xs text-gray-500 mt-1 leading-snug">
+       A strong brand isn't just a logo — it's your voice, your promise, and your edge in a crowded market.
+     </p>
+     <a class="inline-flex items-center mt-2 text-xs font-semibold text-gray-900" href="#">
+      Learn more
+      <span class="ml-2 w-5 h-5 rounded-full bg-green-600 text-white flex items-center justify-center">
+       <i class="fas fa-arrow-up-right">
+       </i>
+      </span>
+     </a>
+    </article>
+    <article>
+     <img alt="Hand planting a seedling in soil in a greenhouse" class="rounded-lg w-full object-cover" height="240" src="https://storage.googleapis.com/a1aa/image/4f8462ca-fff8-4886-2dae-5896fec28ce9.jpg" width="400"/>
+     <h3 class="mt-3 font-semibold text-gray-900 text-sm leading-tight">
+      Building a Website That Actually Converts
+     </h3>
+     <p class="text-xs text-gray-500 mt-1 leading-snug">
+       Discover what separates high-performing websites from the rest — and how to build yours right.
+     </p>
+     <a class="inline-flex items-center mt-2 text-xs font-semibold text-gray-900" href="#">
+      Learn more
+      <span class="ml-2 w-5 h-5 rounded-full bg-green-600 text-white flex items-center justify-center">
+       <i class="fas fa-arrow-up-right">
+       </i>
+      </span>
+     </a>
+    </article>
+   </section>
+  </main>
+
+  <main class="max-w-7xl mx-auto px-6 py-12 sm:py-16 sm:px-10 lg:px-16">
+   <section class="flex flex-col md:flex-row md:items-start md:justify-between gap-10 md:gap-20">
+    <div class="md:flex-1 max-w-md md:max-w-none">
+     <h1 class="text-3xl font-extrabold leading-tight mb-2 md:mb-4 max-w-[18ch]">
+      Have a question?
+      <br/>
+      We are here to answer.
+     </h1>
+    </div>
+    <p class="md:flex-1 max-w-md text-gray-500 text-sm leading-relaxed">
+     We share common trends and strategies for improving your rental making sure in high demand of service unique.
+    </p>
+   </section>
+   <section class="mt-12 max-w-5xl">
+    <div class="flex flex-col gap-8">
+      <article class="border border-gray-200 rounded-md">
+     <button
+      class="w-full flex justify-between items-center px-6 py-4 text-left font-semibold text-gray-900 focus:outline-none focus:ring-2 focus:ring-green-500"
+      aria-expanded="true"
+      aria-controls="faq1"
+      id="faq1-button"
+      type="button"
+      onclick="toggleFaq('faq1')"
+     >
+      <span>Suppliers Mapping</span>
+      <span id="faq1-icon" class="text-xl select-none">−</span>
+     </button>
+     <div
+      id="faq1"
+      class="px-6 pb-4 text-gray-700"
+      role="region"
+      aria-labelledby="faq1-button"
+     >
+    Have questions? We’ve got answers. Below you’ll find quick explanations to common queries about our services, process, and support — helping you make informed decisions with confidence.
+     </div>
+    </article>
+
+    <article class="border border-gray-200 rounded-md">
+     <button
+      class="w-full flex justify-between items-center px-6 py-4 text-left font-semibold text-gray-900 focus:outline-none focus:ring-2 focus:ring-green-500"
+      aria-expanded="false"
+      aria-controls="faq2"
+      id="faq2-button"
+      type="button"
+      onclick="toggleFaq('faq2')"
+     >
+      <span>Risk Assessment?</span>
+      <span id="faq2-icon" class="text-xl select-none">+</span>
+     </button>
+     <div
+      id="faq2"
+      class="hidden px-6 pb-4 text-gray-700"
+      role="region"
+      aria-labelledby="faq2-button"
+     >
+      Risk assessment involves identifying and evaluating potential risks in agricultural operations to minimize negative impacts on productivity and safety.
+     </div>
+    </article>
+
+    <article class="border border-gray-200 rounded-md">
+     <button
+      class="w-full flex justify-between items-center px-6 py-4 text-left font-semibold text-gray-900 focus:outline-none focus:ring-2 focus:ring-green-500"
+      aria-expanded="false"
+      aria-controls="faq3"
+      id="faq3-button"
+      type="button"
+      onclick="toggleFaq('faq3')"
+     >
+      <span>Who is companies be impacted by eudr?</span>
+      <span id="faq3-icon" class="text-xl select-none">+</span>
+     </button>
+     <div
+      id="faq3"
+      class="hidden px-6 pb-4 text-gray-700"
+      role="region"
+      aria-labelledby="faq3-button"
+     >
+      Companies involved in the supply chain of agricultural products may be impacted by the EU Deforestation Regulation (EUDR), requiring compliance with sustainability standards.
+     </div>
+    </article>
+
+    <article class="border border-gray-200 rounded-md">
+     <button
+      class="w-full flex justify-between items-center px-6 py-4 text-left font-semibold text-gray-900 focus:outline-none focus:ring-2 focus:ring-green-500"
+      aria-expanded="false"
+      aria-controls="faq4"
+      id="faq4-button"
+      type="button"
+      onclick="toggleFaq('faq4')"
+     >
+      <span>Can small companies there for non-penalties?</span>
+      <span id="faq4-icon" class="text-xl select-none">+</span>
+     </button>
+     <div
+      id="faq4"
+      class="hidden px-6 pb-4 text-gray-700"
+      role="region"
+      aria-labelledby="faq4-button"
+     >
+      Small companies may have specific provisions or exemptions under certain regulations, but compliance requirements vary and should be reviewed carefully.
+     </div>
+    </article>
+
+    <article class="border border-gray-200 rounded-md">
+     <button
+      class="w-full flex justify-between items-center px-6 py-4 text-left font-semibold text-gray-900 focus:outline-none focus:ring-2 focus:ring-green-500"
+      aria-expanded="false"
+      aria-controls="faq5"
+      id="faq5-button"
+      type="button"
+      onclick="toggleFaq('faq5')"
+     >
+      <span>Who is companies be impacted by eudr?</span>
+      <span id="faq5-icon" class="text-xl select-none">+</span>
+     </button>
+     <div
+      id="faq5"
+      class="hidden px-6 pb-4 text-gray-700"
+      role="region"
+      aria-labelledby="faq5-button"
+     >
+      This question appears similar to FAQ 3. Companies in agricultural supply chains must assess their exposure to EUDR and implement necessary compliance measures.
+     </div>
+    </article>
+    </div>
+   </section>
+  </main>
+
+  <footer class="max-w-7xl mx-auto px-6 py-10 bg-[#222831] text-white">
+    <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-10 md:gap-0 border-b border-gray-700 pb-10">
+      <div class="flex flex-col space-y-4 md:w-1/4">
+        <div class="flex items-center space-x-2">
+          <img src="Verda_logo.png" alt="Optivue Logo" class="h-26 sm:h-12"/>
+          <span class="text-[#8BC34A] font-extrabold text-lg">Verda</span>
+        </div>
+        <p class="text-sm font-normal leading-relaxed">
+          Your one-stop solution to all needs!
+        </p>
+        <div class="flex items-center space-x-2 bg-[#2A2F36] rounded-md px-3 py-2 w-max">
+          <i class="fas fa-envelope text-gray-400 text-sm"></i>
+          <span class="text-xs text-gray-300">hello@Verda.com</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col space-y-3 md:w-1/5">
+        <h3 class="font-semibold text-white text-base">Company</h3>
+        <ul class="space-y-1 text-xs text-gray-400 font-normal">
+          <li><a href="service.html" class="hover:text-white">Service</a></li>
+          <li><a href="about.html" class="hover:text-white">About</a></li>
+          <li><a href="blog.html" class="hover:text-white">Blog</a></li>
+          <li><a href="#" class="hover:text-white">Terms</a></li>
+          <li><a href="#" class="hover:text-white">Cookie policy</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col space-y-3 md:w-1/5">
+        <h3 class="font-semibold text-white text-base">Support</h3>
+        <ul class="space-y-1 text-xs text-gray-400 font-normal">
+          <li><a href="how_it_works.html" class="hover:text-white">How it works</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Help centre</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col space-y-4 md:w-1/4">
+        <h3 class="font-semibold text-white text-base">Newsletter</h3>
+        <form class="flex items-center space-x-2 w-full max-w-xs">
+          <label for="email" class="sr-only">Email</label>
+          <div class="relative flex-grow">
+            <input
+              id="email"
+              type="email"
+              placeholder="Enter your email here"
+              class="w-full rounded-full bg-[#2A2F36] text-xs text-gray-300 placeholder-gray-400 py-2 pl-9 pr-3 focus:outline-none"
+            />
+            <i class="fas fa-envelope absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xs"></i>
+          </div>
+          <button
+            type="submit"
+            class="bg-[#8BC34A] rounded-full p-2 hover:bg-[#7cb42f] transition-colors"
+            aria-label="Submit email"
+          >
+            <i class="fas fa-arrow-right text-white text-xs"></i>
+          </button>
+        </form>
+        <div class="flex space-x-3">
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="Discord"
+            ><i class="fab fa-discord text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="Facebook"
+            ><i class="fab fa-facebook-f text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="Instagram"
+            ><i class="fab fa-instagram text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin-in text-sm"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 pt-6">
+      <span>©2024, <a href="#" class="text-[#8BC34A] hover:underline">Verda</a> | All right reserved.</span>
+      <a href="#" class="mt-3 md:mt-0 hover:underline">Terms of Service</a>
+    </div>
+  </footer>
+<script>
+    function toggleFaq(id) {
+      const content = document.getElementById(id);
+      const button = document.getElementById(id + "-button");
+      const icon = document.getElementById(id + "-icon");
+      const isExpanded = button.getAttribute("aria-expanded") === "true";
+
+      if (isExpanded) {
+        content.classList.add("hidden");
+        button.setAttribute("aria-expanded", "false");
+        icon.textContent = "+";
+      } else {
+        content.classList.remove("hidden");
+        button.setAttribute("aria-expanded", "true");
+        icon.textContent = "−";
+      }
+    }
+
+    const slider = document.getElementById("slider");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const totalImages = slider.children.length;
+    let currentIndex = 0;
+
+    function updateSlider() {
+      slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+      updateIndicators();
+    }
+
+    function updateIndicators() {
+      const indicators = document.querySelectorAll("section.flex.justify-center span");
+      indicators.forEach((dot, idx) => {
+        if (idx === currentIndex) {
+          dot.classList.remove("bg-gray-300");
+          dot.classList.add("bg-green-400");
+        } else {
+          dot.classList.remove("bg-green-400");
+          dot.classList.add("bg-gray-300");
+        }
+      });
+    }
+
+    prevBtn.addEventListener("click", () => {
+      currentIndex = (currentIndex - 1 + totalImages) % totalImages;
+      updateSlider();
+    });
+
+    nextBtn.addEventListener("click", () => {
+      currentIndex = (currentIndex + 1) % totalImages;
+      updateSlider();
+    });
+
+    // Optional: Auto slide every 5 seconds
+    // setInterval(() => {
+    //   currentIndex = (currentIndex + 1) % totalImages;
+    //   updateSlider();
+    // }, 5000);
+
+    updateSlider();
+
+
+    document.addEventListener('DOMContentLoaded', function () {
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const closeMenuButton = document.getElementById('close-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', function () {
+            mobileMenu.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Disable scrolling
+        });
+
+        closeMenuButton.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            document.body.style.overflow = ''; // Enable scrolling
+        });
+
+        // Close menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                document.body.style.overflow = '';
+            });
+        });
+    });
+
+  </script>
+
+ </body>
+</html>

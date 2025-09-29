@@ -1,0 +1,401 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"> 
+  <title>Blog - Verda</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+    }
+    /* Fade-in animation for page content */
+    .fade-enter {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    .fade-enter-active {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+  <header class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+    <a class="flex items-center gap-2" href="index.html">
+         <div class="font-serif text-2xl font-semibold tracking-widest">
+     <img src="Verda_logo.png" alt="Optivue Logo" class="h-16 sm:h-12"/>
+    </div> 
+        <span class="font-semibold text-green-600 text-lg select-none">Verda</span>
+    </a>
+    <!-- Hamburger Icon -->
+    <div class="sm:hidden">
+        <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+            <i class="fas fa-bars text-xl"></i>
+        </button>
+    </div>
+    <nav class="hidden sm:flex space-x-8 text-sm text-gray-700 font-normal">
+        <a class="hover:text-gray-900" href="index.html">Home</a>
+        <a class="hover:text-gray-900" href="about.html">About</a>
+        <a class="hover:text-gray-900" href="service.html">Service</a>
+        <a class="hover:text-gray-900 font-semibold text-gray-900" href="#">Blog</a>
+    </nav>
+    <a class="hidden sm:flex items-center gap-2 border border-green-400 rounded-full px-5 py-2 text-green-600 font-semibold text-sm hover:bg-green-50 transition" href="contact.html">
+        Contact
+        <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+    </a>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden sm:hidden bg-white absolute top-0 left-0 w-full h-full z-50">
+    <div class="flex justify-end p-6">
+        <button id="close-menu-button" class="text-gray-700 focus:outline-none">
+            <i class="fas fa-times text-xl"></i>
+        </button>
+    </div>
+    <nav class="flex flex-col items-center space-y-8 text-lg text-gray-700 font-normal mt-10">
+        <a class="hover:text-gray-900" href="index.html">Home</a>
+        <a class="hover:text-gray-900" href="about.html">About</a>
+        <a class="hover:text-gray-900" href="service.html">Service</a>
+        <a class="hover:text-gray-900 font-semibold text-gray-900" href="#">Blog</a>
+        <a class="flex items-center gap-2 border border-green-400 rounded-full px-5 py-2 text-green-600 font-semibold text-sm hover:bg-green-50 transition" href="contact.html">
+            Contact
+            <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+        </a>
+    </nav>
+</div>
+
+  <main
+    id="content"
+    class="max-w-5xl mx-auto px-6 mt-10 mb-16 opacity-0 translate-y-5"
+  >
+    <!-- Blog list view -->
+    <section id="blog-list" class="fade-enter-active">
+      <h1
+        class="text-3xl sm:text-4xl font-extrabold mb-8 max-w-4xl leading-tight"
+      >
+        Latest Blog Posts
+      </h1>
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        <article
+          class="flex flex-col bg-white rounded-lg shadow-md overflow-hidden cursor-pointer hover:shadow-lg transition-shadow"
+          data-id="1"
+        >
+          <img
+            alt="Golden wheat field with tractor working under clear blue sky"
+            class="w-full h-48 object-cover"
+            src="https://storage.googleapis.com/a1aa/image/54f0937b-8e6b-45a5-30e5-bbcd6686cd71.jpg"
+          />
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">
+              Delivery is reschedule for the next available time slot.
+            </h2>
+            <p class="text-xs text-gray-500 flex-grow leading-relaxed">
+              Delivery delays can disrupt the entire agricultural supply chain, affecting crop freshness and customer satisfaction. This post explores common causes of delivery rescheduling and offers practical solutions to minimize disruptions and improve logistics efficiency.
+            </p>
+            <span
+              class="inline-flex items-center mt-4 text-xs font-semibold text-green-600"
+              >Read more <i class="fas fa-arrow-right ml-1"></i
+            ></span>
+          </div>
+        </article>
+        <article
+          class="flex flex-col bg-white rounded-lg shadow-md overflow-hidden cursor-pointer hover:shadow-lg transition-shadow"
+          data-id="2"
+        >
+          <img
+            alt="Close up of green wheat ears in a field with sunlight"
+            class="w-full h-48 object-cover"
+            src="https://storage.googleapis.com/a1aa/image/2c24c1d1-2668-431d-6e9c-11f0cafd86d9.jpg"
+          />
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">
+              Sustainable farming practices for a better future.
+            </h2>
+            <p class="text-xs text-gray-500 flex-grow leading-relaxed">
+              Sustainable farming is essential for preserving natural resources and ensuring food security. This article covers techniques such as crop rotation, organic fertilization, and water conservation that help farmers increase yields while protecting the environment.
+            </p>
+            <span
+              class="inline-flex items-center mt-4 text-xs font-semibold text-green-600"
+              >Read more <i class="fas fa-arrow-right ml-1"></i
+            ></span>
+          </div>
+        </article>
+        <article
+          class="flex flex-col bg-white rounded-lg shadow-md overflow-hidden cursor-pointer hover:shadow-lg transition-shadow"
+          data-id="3"
+        >
+          <img
+            alt="Hand planting a seedling in soil in a greenhouse"
+            class="w-full h-48 object-cover"
+            src="https://storage.googleapis.com/a1aa/image/4f8462ca-fff8-4886-2dae-5896fec28ce9.jpg"
+          />
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">
+              Innovations in greenhouse technology.
+            </h2>
+            <p class="text-xs text-gray-500 flex-grow leading-relaxed">
+              Greenhouse technology has evolved to include automated climate control, energy-efficient lighting, and integrated pest management. This post explores how these innovations help farmers optimize production and reduce environmental impact.
+            </p>
+            <span
+              class="inline-flex items-center mt-4 text-xs font-semibold text-green-600"
+              >Read more <i class="fas fa-arrow-right ml-1"></i
+            ></span>
+          </div>
+        </article>
+        <article
+          class="flex flex-col bg-white rounded-lg shadow-md overflow-hidden cursor-pointer hover:shadow-lg transition-shadow"
+          data-id="4"
+        >
+          <img
+            alt="Close up of green leaves on a plant"
+            class="w-full h-48 object-cover"
+            src="https://storage.googleapis.com/a1aa/image/258e8e7e-bb12-48b9-1b89-ae8c74fcced0.jpg"
+          />
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">
+              Natural pest control methods.
+            </h2>
+            <p class="text-xs text-gray-500 flex-grow leading-relaxed">
+              Chemical pesticides can harm the environment and human health. This article discusses natural pest control methods such as beneficial insects, crop diversification, and organic sprays that protect crops safely and sustainably.
+            </p>
+            <span
+              class="inline-flex items-center mt-4 text-xs font-semibold text-green-600"
+              >Read more <i class="fas fa-arrow-right ml-1"></i
+            ></span>
+          </div>
+        </article>
+        <article
+          class="flex flex-col bg-white rounded-lg shadow-md overflow-hidden cursor-pointer hover:shadow-lg transition-shadow"
+          data-id="5"
+        >
+          <img
+            alt="Red tractor working in a green field under blue sky"
+            class="w-full h-48 object-cover"
+            src="https://storage.googleapis.com/a1aa/image/5f5ae30c-670e-47cc-dd83-af8d4746bce2.jpg"
+          />
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">
+              Efficient machinery for modern farming.
+            </h2>
+            <p class="text-xs text-gray-500 flex-grow leading-relaxed">
+              Modern machinery increases farm productivity and reduces labor costs. This post reviews the latest tractors, harvesters, and precision farming equipment that help farmers work smarter and more sustainably.
+            </p>
+            <span
+              class="inline-flex items-center mt-4 text-xs font-semibold text-green-600"
+              >Read more <i class="fas fa-arrow-right ml-1"></i
+            ></span>
+          </div>
+        </article>
+        <article
+          class="flex flex-col bg-white rounded-lg shadow-md overflow-hidden cursor-pointer hover:shadow-lg transition-shadow"
+          data-id="6"
+        >
+          <img
+            alt="Hands wearing gloves holding a plant with soil"
+            class="w-full h-48 object-cover"
+            src="https://storage.googleapis.com/a1aa/image/3521252f-ffb0-4adf-ece5-627d816e83fe.jpg"
+          />
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">
+              Soil health and its importance.
+            </h2>
+            <p class="text-xs text-gray-500 flex-grow leading-relaxed">
+              Healthy soil is the foundation of productive farming. This article explains soil composition, the role of microbes, and best practices for maintaining soil fertility and structure to ensure long-term farm success.
+            </p>
+            <span
+              class="inline-flex items-center mt-4 text-xs font-semibold text-green-600"
+              >Read more <i class="fas fa-arrow-right ml-1"></i
+            ></span>
+          </div>
+        </article>
+        <article
+          class="flex flex-col bg-white rounded-lg shadow-md overflow-hidden cursor-pointer hover:shadow-lg transition-shadow"
+          data-id="7"
+        >
+          <img
+            alt="Farmer using drone to monitor crops in a field"
+            class="w-full h-48 object-cover"
+            src="https://storage.googleapis.com/a1aa/image/7a8f9b3c-3f4a-4d2a-9f3e-1a2b3c4d5e6f.jpg"
+          />
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">
+              The role of drones in precision agriculture.
+            </h2>
+            <p class="text-xs text-gray-500 flex-grow leading-relaxed">
+              Drones provide real-time data on crop health, soil conditions, and irrigation needs. This post explores how drone technology helps farmers make informed decisions, reduce waste, and increase yields.
+            </p>
+            <span
+              class="inline-flex items-center mt-4 text-xs font-semibold text-green-600"
+              >Read more <i class="fas fa-arrow-right ml-1"></i
+            ></span>
+          </div>
+        </article>
+        <article
+          class="flex flex-col bg-white rounded-lg shadow-md overflow-hidden cursor-pointer hover:shadow-lg transition-shadow"
+          data-id="8"
+        >
+          <img
+            alt="Solar panels installed on a farm roof"
+            class="w-full h-48 object-cover"
+            src="https://storage.googleapis.com/a1aa/image/solar-farm-panels.jpg"
+          />
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">
+              Renewable energy solutions for farms.
+            </h2>
+            <p class="text-xs text-gray-500 flex-grow leading-relaxed">
+              Solar and wind energy reduce farm operating costs and carbon footprint. This article discusses installation, benefits, and incentives for adopting renewable energy on agricultural properties.
+            </p>
+            <span
+              class="inline-flex items-center mt-4 text-xs font-semibold text-green-600"
+              >Read more <i class="fas fa-arrow-right ml-1"></i
+            ></span>
+          </div>
+        </article>
+      </section>
+    </section>
+
+    <!-- Blog detail view (hidden initially) -->
+    <section
+      id="blog-detail"
+      class="hidden fade-enter"
+      aria-live="polite"
+      aria-label="Blog post content"
+    >
+      <button
+        id="backBtn"
+        class="mb-6 text-green-600 font-semibold text-sm hover:underline flex items-center gap-1"
+        aria-label="Back to blog list"
+      >
+        <i class="fas fa-arrow-left"></i> Back to Blog
+      </button>
+      <article class="bg-white rounded-lg shadow-md overflow-hidden">
+        <img
+          id="detailImage"
+          alt=""
+          class="w-full h-80 object-cover max-w-4xl mx-auto"
+          src=""
+          width="900"
+          height="400"
+        />
+        <div class="p-6 max-w-4xl mx-auto">
+          <h1 id="detailTitle" class="text-3xl font-extrabold text-gray-900 mb-6"></h1>
+          <p id="detailContent" class="text-gray-700 leading-relaxed whitespace-pre-line text-lg"></p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer
+    class="max-w-7xl mx-auto px-6 py-10 bg-[#222831] text-white"
+    aria-label="Footer"
+  >
+    <div
+      class="flex flex-col md:flex-row md:justify-between md:items-start gap-10 md:gap-0 border-b border-gray-700 pb-10"
+    >
+      <div class="flex flex-col space-y-4 md:w-1/4">
+        <div class="flex items-center space-x-2">
+          <img src="Verda_logo.png" alt="Optivue Logo" class="h-16 sm:h-12"/>
+          <span class="text-[#8BC34A] font-extrabold text-lg">Verda</span>
+        </div>
+        <p class="text-sm font-normal leading-relaxed">
+          Your one-stop solution to all needs!
+        </p>
+        <div
+          class="flex items-center space-x-2 bg-[#2A2F36] rounded-md px-3 py-2 w-max"
+        >
+          <i class="fas fa-envelope text-gray-400 text-sm"></i>
+          <span class="text-xs text-gray-300">hello@Verda.com</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col space-y-3 md:w-1/5">
+        <h3 class="font-semibold text-white text-base">Company</h3>
+        <ul class="space-y-1 text-xs text-gray-400 font-normal">
+          <li><a href="service.html" class="hover:text-white">Service</a></li>
+          <li><a href="about.html" class="hover:text-white">About</a></li>
+          <li><a href="#" class="hover:text-white">Blog</a></li>
+          <li><a href="#" class="hover:text-white">Terms</a></li>
+          <li><a href="#" class="hover:text-white">Cookie policy</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col space-y-3 md:w-1/5">
+        <h3 class="font-semibold text-white text-base">Support</h3>
+        <ul class="space-y-1 text-xs text-gray-400 font-normal">
+          <li><a href="how_it_works.html" class="hover:text-white">How it works</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Help centre</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col space-y-4 md:w-1/4">
+        <h3 class="font-semibold text-white text-base">Newsletter</h3>
+        <form class="flex items-center space-x-2 w-full max-w-xs">
+          <label for="email" class="sr-only">Email</label>
+          <div class="relative flex-grow">
+            <input
+              id="email"
+              type="email"
+              placeholder="Enter your email here"
+              class="w-full rounded-full bg-[#2A2F36] text-xs text-gray-300 placeholder-gray-400 py-2 pl-9 pr-3 focus:outline-none"
+            />
+            <i
+              class="fas fa-envelope absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xs"
+            ></i>
+          </div>
+          <button
+            type="submit"
+            class="bg-[#8BC34A] rounded-full p-2 hover:bg-[#7cb42f] transition-colors"
+            aria-label="Submit email"
+          >
+            <i class="fas fa-arrow-right text-white text-xs"></i>
+          </button>
+        </form>
+        <div class="flex space-x-3">
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="Discord"
+            ><i class="fab fa-discord text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="Facebook"
+            ><i class="fab fa-facebook-f text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="Instagram"
+            ><i class="fab fa-instagram text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin-in text-sm"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 pt-6">
+      <span>©2024, <a href="#" class="text-[#8BC34A] hover:underline">Verda</a> | All right reserved.</span>
+      <a href="#" class="mt-3 md:mt-0 hover:underline">Terms of Service</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

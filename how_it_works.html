@@ -1,0 +1,251 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"> 
+  <title>How it works - Verda</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+  <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+    <a class="flex items-center gap-2" href="index.html">
+        <div class="font-serif text-2xl font-semibold tracking-widest">
+     <img src="Verda_logo.png" alt="Optivue Logo" class="h-16 sm:h-12"/>
+    </div> 
+        <span class="font-semibold text-green-600 text-lg select-none">Verda</span>
+    </a>
+    <!-- Hamburger Icon -->
+    <div class="sm:hidden">
+        <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+            <i class="fas fa-bars text-xl"></i>
+        </button>
+    </div>
+    <nav class="hidden sm:flex space-x-8 text-sm text-gray-700 font-normal">
+        <a class="hover:text-gray-900" href="index.html">Home</a>
+        <a class="hover:text-gray-900" href="about.html">About</a>
+        <a class="hover:text-gray-900" href="service.html">Service</a>
+        <a class="hover:text-gray-900" href="blog.html">Blog</a>
+    </nav>
+    <a class="hidden sm:flex items-center gap-2 border border-green-400 rounded-full px-5 py-2 text-green-600 font-semibold text-sm hover:bg-green-50 transition" href="contact.html">
+        Contact
+        <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+    </a>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden sm:hidden bg-white absolute top-0 left-0 w-full h-full z-50">
+    <div class="flex justify-end p-6">
+        <button id="close-menu-button" class="text-gray-700 focus:outline-none">
+            <i class="fas fa-times text-xl"></i>
+        </button>
+    </div>
+    <nav class="flex flex-col items-center space-y-8 text-lg text-gray-700 font-normal mt-10">
+        <a class="hover:text-gray-900" href="index.html">Home</a>
+        <a class="hover:text-gray-900" href="about.html">About</a>
+        <a class="hover:text-gray-900" href="service.html">Service</a>
+        <a class="hover:text-gray-900" href="blog.html">Blog</a>
+        <a class="flex items-center gap-2 border border-green-400 rounded-full px-5 py-2 text-green-600 font-semibold text-sm hover:bg-green-50 transition" href="contact.html">
+            Contact
+            <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+        </a>
+    </nav>
+</div>
+
+  <main class="max-w-4xl mx-auto px-6 mt-10 mb-16">
+    <h1 class="text-3xl sm:text-4xl font-extrabold mb-8 leading-tight">
+      How It Works
+    </h1>
+    <p class="text-gray-700 mb-10 leading-relaxed max-w-3xl">
+      At Verda, we provide sustainable agricultural solutions designed to help farmers and businesses optimize productivity while protecting the environment. Here’s how our process works to deliver value and support your success.
+    </p>
+
+    <section class="space-y-12">
+      <article class="flex flex-col sm:flex-row sm:items-start gap-6">
+        <div class="flex-shrink-0 text-green-600 text-4xl">
+          <i class="fas fa-search-location"></i>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold mb-2">1. Assessment & Planning</h2>
+          <p class="text-gray-700 leading-relaxed">
+            We begin by assessing your farm’s unique conditions, challenges, and goals. Our experts analyze soil health, climate, and crop needs to develop a customized plan that maximizes yield and sustainability.
+          </p>
+        </div>
+      </article>
+
+      <article class="flex flex-col sm:flex-row sm:items-start gap-6">
+        <div class="flex-shrink-0 text-green-600 text-4xl">
+          <i class="fas fa-tools"></i>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold mb-2">2. Implementation</h2>
+          <p class="text-gray-700 leading-relaxed">
+            We provide access to modern machinery, irrigation systems, and sustainable farming techniques. Our team supports you throughout the implementation phase to ensure best practices and efficient resource use.
+          </p>
+        </div>
+      </article>
+
+      <article class="flex flex-col sm:flex-row sm:items-start gap-6">
+        <div class="flex-shrink-0 text-green-600 text-4xl">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold mb-2">3. Monitoring & Optimization</h2>
+          <p class="text-gray-700 leading-relaxed">
+            Using advanced technologies like drones and sensors, we continuously monitor crop health and environmental conditions. This data helps us optimize inputs and adjust strategies to improve productivity and sustainability.
+          </p>
+        </div>
+      </article>
+
+      <article class="flex flex-col sm:flex-row sm:items-start gap-6">
+        <div class="flex-shrink-0 text-green-600 text-4xl">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold mb-2">4. Support & Training</h2>
+          <p class="text-gray-700 leading-relaxed">
+            We offer ongoing support and training to help you adopt new technologies and sustainable practices. Our goal is to empower you with knowledge and tools for long-term success.
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer
+    class="max-w-7xl mx-auto px-6 py-10 bg-[#222831] text-white"
+    aria-label="Footer"
+  >
+    <div
+      class="flex flex-col md:flex-row md:justify-between md:items-start gap-10 md:gap-0 border-b border-gray-700 pb-10"
+    >
+      <div class="flex flex-col space-y-4 md:w-1/4">
+        <div class="flex items-center space-x-2">
+          <img src="Verda_logo.png" alt="Optivue Logo" class="h-16 sm:h-12"/>
+          <span class="text-[#8BC34A] font-extrabold text-lg">Verda</span>
+        </div>
+        <p class="text-sm font-normal leading-relaxed">
+          Your one-stop solution to all needs!
+        </p>
+        <div
+          class="flex items-center space-x-2 bg-[#2A2F36] rounded-md px-3 py-2 w-max"
+        >
+          <i class="fas fa-envelope text-gray-400 text-sm"></i>
+          <span class="text-xs text-gray-300">hello@Verda.com</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col space-y-3 md:w-1/5">
+        <h3 class="font-semibold text-white text-base">Company</h3>
+        <ul class="space-y-1 text-xs text-gray-400 font-normal">
+          <li><a href="service.html" class="hover:text-white">Service</a></li>
+          <li><a href="about.html" class="hover:text-white">About</a></li>
+          <li><a href="blog.html" class="hover:text-white">Blog</a></li>
+          <li><a href="#" class="hover:text-white">Terms</a></li>
+          <li><a href="#" class="hover:text-white">Cookie policy</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col space-y-3 md:w-1/5">
+        <h3 class="font-semibold text-white text-base">Support</h3>
+        <ul class="space-y-1 text-xs text-gray-400 font-normal">
+          <li><a href="#" class="hover:text-white">How it works</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Help centre</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col space-y-4 md:w-1/4">
+        <h3 class="font-semibold text-white text-base">Newsletter</h3>
+        <form class="flex items-center space-x-2 w-full max-w-xs">
+          <label for="email" class="sr-only">Email</label>
+          <div class="relative flex-grow">
+            <input
+              id="email"
+              type="email"
+              placeholder="Enter your email here"
+              class="w-full rounded-full bg-[#2A2F36] text-xs text-gray-300 placeholder-gray-400 py-2 pl-9 pr-3 focus:outline-none"
+            />
+            <i
+              class="fas fa-envelope absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xs"
+            ></i>
+          </div>
+          <button
+            type="submit"
+            class="bg-[#8BC34A] rounded-full p-2 hover:bg-[#7cb42f] transition-colors"
+            aria-label="Submit email"
+          >
+            <i class="fas fa-arrow-right text-white text-xs"></i>
+          </button>
+        </form>
+        <div class="flex space-x-3">
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="Discord"
+            ><i class="fab fa-discord text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="Facebook"
+            ><i class="fab fa-facebook-f text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="Instagram"
+            ><i class="fab fa-instagram text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="border border-gray-600 rounded-full p-2 text-gray-400 hover:text-white hover:border-white transition-colors"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin-in text-sm"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 pt-6">
+      <span>©2024, <a href="#" class="text-[#8BC34A] hover:underline">Verda</a> | All right reserved.</span>
+      <a href="#" class="mt-3 md:mt-0 hover:underline">Terms of Service</a>
+    </div>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const closeMenuButton = document.getElementById('close-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', function () {
+            mobileMenu.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Disable scrolling
+        });
+
+        closeMenuButton.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            document.body.style.overflow = ''; // Enable scrolling
+        });
+
+        // Close menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                document.body.style.overflow = '';
+            });
+        });
+    });
+</script>
+</body>
+</html>
